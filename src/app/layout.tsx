@@ -13,34 +13,21 @@ const cairo = Cairo({
 export const metadata: Metadata = {
   title: "جذور | حلل مشكلتك الدراسية خطوة بخطوة",
   description:
-    "تطبيق جذور يرشدك من المشكلة الظاهرة إلى أقرب سبب، ثم يقارن الحلول ويرسم لك خطة صغيرة قابلة للتنفيذ خلال 7 أيام.",
-  keywords: ["جذور", "دراسة", "تنظيم وقت", "تشخيص دراسي", "طلاب", "مذاكرة", "امتحانات"],
+    "تطبيق جذور — نسخة الويب. يرشدك من المشكلة الظاهرة إلى أقرب سبب، ثم يقارن الحلول ويرسم لك خطة صغيرة قابلة للتنفيذ خلال 7 أيام.",
+  keywords: ["جذور", "دراسة", "تنظيم وقت", "تشخيص دراسي", "طلاب", "مذاكرة", "امتحانات", "ويب"],
   authors: [{ name: "Koko7777949" }],
-  repository: "https://github.com/Koko7777949/juzoor-study-diagnostic",
-  manifest: "/manifest.json",
   openGraph: {
     title: "جذور | حلل مشكلتك الدراسية خطوة بخطوة",
-    description: "تطبيق جذور يرشدك من المشكلة الظاهرة إلى أقرب سبب، ثم يقارن الحلول ويرسم لك خطة صغيرة قابلة للتنفيذ خلال 7 أيام.",
+    description: "نسخة الويب من تطبيق جذور — تشخيص دراسي تفاعلي بمحرك قواعد حتمي.",
     type: "website",
     locale: "ar_EG",
-  },
-  appleWebApp: {
-    capable: true,
-    title: "جذور",
-    statusBarStyle: "default",
-  },
-  formatDetection: {
-    telephone: false,
   },
 };
 
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  maximumScale: 1,
-  userScalable: false,
   themeColor: "#0F6766",
-  viewportFit: "cover",
 };
 
 export default function RootLayout({

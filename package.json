@@ -90,5 +90,6 @@
     "tailwindcss": "^4",
     "tw-animate-css": "^1.3.5",
     "typescript": "^5"
-  }
+  },
+  "description": "جذور (Juzoor) — Web application for Arabic study problem diagnosis. Deterministic rule engine, no AI at runtime."
 }
